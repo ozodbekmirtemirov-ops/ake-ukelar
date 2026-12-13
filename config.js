@@ -36,4 +36,4 @@ export const isConfigured = !placeholder(SUPABASE_URL) && !placeholder(SUPABASE_
 export const isPushConfigured = !placeholder(VAPID_PUBLIC_KEY);
 
 // Версия приложения (показывается в Настройках)
-export const APP_VERSION = '1.1.0';
+export const APP_VERSION = '1.1.1';

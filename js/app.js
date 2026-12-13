@@ -177,7 +177,8 @@ if (isConfigured) {
   buildNav();
   buildSync();
   sb.auth.onAuthStateChange((event) => {
-    if (event === 'SIGNED_IN' && !store.state.user) boot();
+    // нельзя ждать запросы Supabase внутри этого обработчика (иначе блокировка) — запускаем после него
+    if (event === 'SIGNED_IN' && !store.state.user) setTimeout(() => boot(), 0);
     if (event === 'SIGNED_OUT') { store.state.user = null; store.state.workspace = null; navigate('/login', { replace: true }); }
   });
 }

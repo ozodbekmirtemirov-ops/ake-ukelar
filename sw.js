@@ -1,5 +1,5 @@
 /* AKE UKELAR service worker — app-shell cache + Web Push */
-const VERSION = 'ake-v1.2.0';
+const VERSION = 'ake-v1.2.1';
 const SHELL = [
   './', './index.html', './manifest.webmanifest', './config.js', './css/app.css',
   './js/app.js', './js/supabase.js', './js/store.js', './js/api.js', './js/ui.js', './js/icons.js',
