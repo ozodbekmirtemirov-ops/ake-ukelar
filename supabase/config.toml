@@ -1,0 +1,7 @@
+# Настройки функций для Supabase CLI (supabase functions deploy)
+[functions.notify]
+verify_jwt = true
+
+[functions.reminders]
+# Вызывается cron-задачей с секретом x-cron-secret, JWT не нужен
+verify_jwt = false
